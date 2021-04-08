@@ -2,7 +2,7 @@
 Go to https://github.com/17aclemons/NcaaWebscraperSUUSportsAnalytics
 Click the Download Code Button and select download zip
 Inline-style:
-![Image](https://github.com/17aclemons/NcaaWebscraperSUUSportsAnalytics/tree/main/images/download.PNG
+![Image](https://github.com/17aclemons/NcaaWebscraperSUUSportsAnalytics/blob/main/images/download.PNG)
 
 Extract the folder from the zip file
 
