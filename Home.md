@@ -1,4 +1,4 @@
-#Get the files
+# Get the files
 Go to https://github.com/17aclemons/NcaaWebscraperSUUSportsAnalytics
 Click the Download Code Button and select download zip
 Inline-style:
